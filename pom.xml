@@ -85,6 +85,7 @@
         <suiteXmlFiles>
             <suiteXmlFile>testng.xml</suiteXmlFile>
         </suiteXmlFiles>
+        <reportsDirectory>${project.basedir}/test-output</reportsDirectory>
         <properties>
             <property>
                 <name>usedefaultlisteners</name>
