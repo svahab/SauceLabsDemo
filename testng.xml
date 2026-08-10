@@ -1,0 +1,42 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SwagLabs E2E Automation Suite" verbose="1">
+    <listeners>
+        <listener class-name="utils.TestListener"/>
+    </listeners>
+
+    <test name="Login Tests">
+        <classes>
+            <class name="com.saucelabs.tests.LoginTest"/>
+        </classes>
+    </test>
+    <test name="Session Security Tests">
+        <classes>
+            <class name="com.saucelabs.tests.SessionSecurityTest"/>
+        </classes>
+    </test>
+    <test name="Catalog Tests">
+        <classes>
+            <class name="com.saucelabs.tests.CatalogTest"/>
+        </classes>
+    </test>
+    <test name="Sort Tests">
+        <classes>
+            <class name="com.saucelabs.tests.SortTest"/>
+        </classes>
+    </test>
+    <test name="Cart Tests">
+        <classes>
+            <class name="com.saucelabs.tests.CartTest"/>
+        </classes>
+    </test>
+    <test name="Checkout Tests">
+        <classes>
+            <class name="com.saucelabs.tests.CheckoutTest"/>
+        </classes>
+    </test>
+    <test name="Logout Tests">
+        <classes>
+            <class name="com.saucelabs.tests.LogoutTest"/>
+        </classes>
+    </test>
+</suite>

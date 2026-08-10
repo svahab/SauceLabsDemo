@@ -1,0 +1,20 @@
+# Claude Code project config (local only, not published)
+.claude/
+
+# Maven
+target/
+
+# Eclipse workspace metadata (machine-specific, not project config)
+.metadata/
+bin/
+
+# Test run output
+test-output/
+
+# Debug scratch files from the network-restricted TestNG workaround (see CLAUDE.md)
+cp.txt
+xdebug.txt
+
+# OS
+Thumbs.db
+.DS_Store
